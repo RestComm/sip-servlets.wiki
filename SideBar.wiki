@@ -1,0 +1,46 @@
+=Overview=
+
+Introduction
+Downloads
+Roadmap
+License
+QA
+
+=Documentation=
+
+Community User Guide
+SIP Servlets 1.1 Javadoc
+Mobicents SIP Servlets Extensions Javadoc
+
+=Frameworks=
+
+CDI Telco Framework
+SSF
+
+=Examples=
+
+JBoss 4.x only Examples
+JBoss 5.x only Examples
+MSS 2.X only Examples
+
+=Contribute=
+
+How to Contribute
+Write a Test/Run the Testsuite
+Feedback
+Source Repository
+Mobicents Sip Servlets in Eclipse
+
+=Community=
+
+Project Team
+Acknowledgements
+Issue Tracker
+Project Blogs
+User Forum
+Develper Forum
+Legacy Project site
+ 
+= Acknowledges =
+We would like to to thank the following software vendors for providing special licenses for Mobicents developers:
+ * [http://www.ej-technologies.com ej-technologies JProfiler]
