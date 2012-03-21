@@ -1,22 +1,45 @@
-Welcome to the Mobicents Open Source Community White Board
-= Platform Projects = 
- * [Diameter Mobicents Diameter]
- * [SLEE Mobicents JAIN SLEE] 
- * [MMS Mobicents Media Server (MMS)]  
- * [MSPS Mobicents SIP Presence Service (MSPS)] 
- * [MSS Mobicents SIP Servlets (MSS)]
- * [SS7 Mobicents SS7]
-= Incubator Projects =
- * [Cloud Mobicents in the Cloud]
- * [Cluster FT/HA Cluster Framework]
- * [Balancer SIP Balancer]
- * [JainSipHa JAIN SIP HA Extension]
- * [USSD USSD Gateway]
- * [Stream Stream Library]
- * [ASN ASN Library]
- * [SMPP SMPP Stack]
-= Google Summer of Code = 
-  [MobicentsGSoC]
+=Overview=
+
+Introduction
+Downloads
+Roadmap
+License
+QA
+
+=Documentation=
+
+Community User Guide
+SIP Servlets 1.1 Javadoc
+Mobicents SIP Servlets Extensions Javadoc
+
+=Frameworks=
+
+CDI Telco Framework
+SSF
+
+=Examples=
+
+JBoss 4.x only Examples
+JBoss 5.x only Examples
+MSS 2.X only Examples
+
+=Contribute=
+
+How to Contribute
+Write a Test/Run the Testsuite
+Feedback
+Source Repository
+Mobicents Sip Servlets in Eclipse
+
+=Community=
+
+Project Team
+Acknowledgements
+Issue Tracker
+Project Blogs
+User Forum
+Develper Forum
+Legacy Project site
  
 = Acknowledges =
 We would like to to thank the following software vendors for providing special licenses for Mobicents developers:
