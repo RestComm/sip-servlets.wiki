@@ -53,12 +53,3 @@ Acknowledgements
 Issue Tracker
 
 Project Blogs
-
-User Forum
-
-Develper Forum
-
- 
-= Acknowledges =
-We would like to to thank the following software vendors for providing special licenses for Mobicents developers:
- * [http://www.ej-technologies.com ej-technologies JProfiler]
