@@ -22,8 +22,6 @@ SSF
 
 =Examples=
 
-JBoss 4.x only Examples
-
 JBoss 5.x only Examples
 
 MSS 2.X only Examples
