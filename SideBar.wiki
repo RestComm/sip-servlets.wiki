@@ -6,10 +6,6 @@ Downloads
 
 Roadmap
 
-License
-
-QA
-
 =Documentation=
 
 Community User Guide
