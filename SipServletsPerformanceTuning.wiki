@@ -1,0 +1,14 @@
+#summary Performance Tuning Guidelines for SIP Servlets
+#labels sipservlets,performance,tuning
+
+= Performance Tuning =
+
+Performance tuning SIP Servlets applications is a non-trivial exercise that requires good understanding of JVM, Garbage Collection, and SIP Servlet semantics.
+
+At JUDCon 2011, Jean Deruelle and Naoki Nishihara presented best practices for tuning Mobicents SIP Servlets.
+
+The presentation is published on `SlideShare`:
+http://slidesha.re/vT0G9V
+
+
+This Wiki page is the placeholder for future comments and contributions related to SIP Servlets performance tuning.
