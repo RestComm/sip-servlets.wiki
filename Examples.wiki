@@ -1,0 +1,27 @@
+#summary List of Mobicents SIP Servlets Examples.
+
+_You can play with most of our examples in 2 differents ways. From the binary or right from the source like a true hacker :-)
+For testing against the examples you'll need to use some SIP softphones. We tested most of the examples with WengoPhone, 3CX VoIP Client, SJ Phone 1.65, Ekiga, linphone and XLite. Most of the examples uses the 5090 port for one of the SIP softphone to be contacted so please make sure, it is configured that way._
+
+= Generic Examples =
+
+Here is our list of examples that also helps us testing out our implementation, those examples will work on all versions of Mobicents Sip Servlets (Tomcat 6, 7,JBoss 5.x and JBoss 7.x) :
+
+  * [Call Blocking Call Blocking] : UAS application
+  * [CallForwarding Call Forwarding] : B2BUA application
+  * The two previous examples can be composed and become a new application known as [CallController Call Controller]
+  * [SpeedDial Speed Dial] : proxy application
+  * [LocationService Location Service] : proxy application
+  * The two previous examples can be composed and become a new application showing what can be achieved with two [chained proxy applications]
+  * [Click2Call Click to Call] : Converged application
+  * [ChatServer Chat Server] : support for sip extension MESSAGE
+
+= Advanced Examples =
+
+  * [MSSJBoss5Examples Examples for Mobicents Sip Servlets on JBoss AS 5.x] only showcasing Media (JSR 309 based) and Diameter/IMS are also available
+
+= Java EE6/Servlet 3.0 Examples =
+
+Because they leverages unique features of Servlet 3.0 and Java EE 6 specifications, the examples below will work only on Mobicents Sip Servlets on Tomcat 7 or JBoss AS 7
+
+  * [Click2CallAsync Click to Call Async Servlet 3.0] : Revised the click to call application by integrating Servlet 3.0 Async features.
