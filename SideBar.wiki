@@ -16,9 +16,9 @@
 
 =Frameworks=
 
-CDI Telco Framework
+[http://www.mobicents.org/mss/ctf/mss-ctf.html CDI Telco Framework]
 
-SSF
+[http://www.mobicents.org/mss-ssf.html SSF]
 
 =Examples=
 
