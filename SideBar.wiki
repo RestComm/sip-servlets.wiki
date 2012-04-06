@@ -28,12 +28,8 @@ MSS 2.X only Examples
 
 =Contribute=
 
-How to Contribute
+[Contribute How to Contribute]
 
-Write a Test/Run the Testsuite
-
-Feedback
-
-Source Repository
+[MSSTestsuite Write a Test/Run the Testsuite]
 
 [MSSEclipse Mobicents Sip Servlets in Eclipse]
