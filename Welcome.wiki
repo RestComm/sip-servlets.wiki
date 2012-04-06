@@ -13,4 +13,4 @@ Following is the list of features making it one of the best open source Sip Serv
   
   * [https://mobicents.ci.cloudbees.com/job/Mobicents-SipServlets-Release/ws/documentation/html_single/index.html#sscacc-MSS_Concurrency_and_Congestion_Control Concurrency and Congestion Control]
   * [https://mobicents.ci.cloudbees.com/job/Mobicents-SipServlets-Release/ws/documentation/html_single/index.html#ssds-Diameter_Support Diameter] and [https://mobicents.ci.cloudbees.com/job/Mobicents-SipServlets-Release/ws/documentation/html_single/index.html#saimse-SIP_and_IMS_Extensions IMS] Support
-  * [SIP Servlets/JAIN SLEE Interoperability]
+  * [https://mobicents.ci.cloudbees.com/job/Mobicents-SipServlets-Release/ws/documentation/html_single/index.html#ss_jslee_interop SIP Servlets/JAIN SLEE Interoperability]
