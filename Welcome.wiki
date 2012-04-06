@@ -7,7 +7,7 @@ Following is the list of features making it one of the best open source Sip Serv
   * [https://mobicents.ci.cloudbees.com/job/Mobicents-SipServlets-Release/ws/documentation/html_single/index.html#mipbx-Media_Support Built-in Media Support] to build PBX, Announcement, Conference, IVR,   Call Centers kind of applications
   * [https://mobicents.ci.cloudbees.com/job/Mobicents-SipServlets-Release/ws/documentation/html_single/index.html#d0e8511 Eclipse Tooling] to quickly create new Sip Servlets projects in your favorite Eclipse IDE
   * Development Frameworks to enhance your productivity :
-    * [http://www.mobicents.org/mss/ctf/mss-ctf.hmlt CDI Telco Framework]
+    * [http://docs.jboss.org/mobicents/frameworks/ctf/1.0.0.ALPHA1/user_guide/en-US/html_single/ CDI Telco Framework]
     * [http://www.mobicents.org/products_sip_servlets.html#mss-ssf.hmlt Spring SipServlets Framework]
     * [http://echarts.org/ECharts-for-SIP-Servlets/What-is-ECharts-for-SIP-Servlets.html ECharts For SIP Servlets framework (E4SS)]
   
