@@ -36,14 +36,4 @@ Feedback
 
 Source Repository
 
-Mobicents Sip Servlets in Eclipse
-
-=Community=
-
-Project Team
-
-Acknowledgements
-
-Issue Tracker
-
-Project Blogs
+[MSSEclipse Mobicents Sip Servlets in Eclipse]
