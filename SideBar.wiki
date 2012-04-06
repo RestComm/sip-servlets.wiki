@@ -16,7 +16,7 @@
 
 =Frameworks=
 
-[http://www.mobicents.org/mss/ctf/mss-ctf.html CDI Telco Framework]
+[http://docs.jboss.org/mobicents/frameworks/ctf/1.0.0.ALPHA1/user_guide/en-US/html_single/ CDI Telco Framework]
 
 [http://www.mobicents.org/mss-ssf.html SSF]
 
