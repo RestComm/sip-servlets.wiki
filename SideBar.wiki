@@ -22,7 +22,7 @@
 
 =Examples=
 
-Examples
+[Examples Examples]
 
 =Contribute=
 
