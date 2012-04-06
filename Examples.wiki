@@ -12,7 +12,7 @@ Here is our list of examples that also helps us testing out our implementation, 
   * The two previous examples can be composed and become a new application known as [https://mobicents.ci.cloudbees.com/job/Mobicents-SipServlets-Release/ws/documentation/html_single/index.html#sfss-The_Call-Controller_Service  Call Controller]
   * [SpeedDial Speed Dial] : proxy application
   * [https://mobicents.ci.cloudbees.com/job/Mobicents-SipServlets-Release/ws/documentation/html_single/index.html#sfss-The_Location_Service Location Service] : proxy application
-  * The two previous examples can be composed and become a new application showing what can be achieved with two [chained proxy applications]
+  * The two previous examples can be composed and become a new application showing what can be achieved with two [SpeedDialLocationService chained proxy applications]
   * [Click2Call Click to Call] : Converged application
   * [ChatServer Chat Server] : support for sip extension MESSAGE
 
