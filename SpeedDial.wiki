@@ -38,6 +38,9 @@ from the svn repository. Just call mvn clean install war:inplace to create the w
 
 = How to play with it =
 
-Start two SIP Phones. One phone should be setup as sip:receiver@sip-servlets.com on ip address 127.0.0.1 and port 5090 The other phone can be registered as anything
+Start two SIP Phones. 
+
+One phone should be setup as sip:receiver@sip-servlets.com on ip address 127.0.0.1 and port 5090 The other phone can be registered as anything
 The SIP phone doesn't have to be registered.
+
 From the second phone, make a call to sip:9@sip-servlets.com you should have the "receiver" phone ringing.
