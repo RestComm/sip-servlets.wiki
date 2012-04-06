@@ -1,4 +1,4 @@
-#summary Write a testcase and Run the Testsuite for Mobicents Sip Servlets
+#summary Write a testcase and Run the Test Suite for Mobicents Sip Servlets
 
 = Write a testcase and Run the TestSuite for Mobicents Sip Servlets =
 
