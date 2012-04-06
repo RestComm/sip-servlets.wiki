@@ -15,10 +15,10 @@ This simple example shows how SIP Servlets can be used along with HTTP servlets 
 
 == From the binary ==
 
-Download the latest version of the war file corresponding to this example from [https://oss.sonatype.org/content/groups/public/org/mobicents/servlet/sip/examples/click-to-call-servlet/ here]
+Download the latest version of the war file corresponding to this example from [https://oss.sonatype.org/content/groups/public/org/mobicents/servlet/sip/examples/click-to-call-servlet3.0/ here]
 
 Drop the downloaded war file into your tomcat_home/webapps directory or jboss_home/server/default/deploy directory
-Get the [http://sipservlets.googlecode.com/git/sip-servlets-examples/click-to-call/click2call-dar.properties corresponding dar configuration file].
+Get the [http://sipservlets.googlecode.com/git/sip-servlets-examples/click-to-call-servlet3/click2call-async-dar.properties corresponding dar configuration file].
 
 To understand what the dar configuration file is used for, check the Application Router Documentation .
 
@@ -31,26 +31,19 @@ You can now run your container (Tomcat or Jboss).
  
 == From the source ==
 
-Please check out the speed dial example located under [http://code.google.com/p/sipservlets/source/browse/#git%2Fsip-servlets-examples%2Fclick-to-call this location]
+Please check out the speed dial example located under [http://code.google.com/p/sipservlets/source/browse/#git%2Fsip-servlets-examples%2Fclick-to-call-servlet3 this location]
 from the svn repository. Just call mvn clean install war:inplace to create the war file in the target directory
 
 = How to play with it =
 
 Starts Two sip phones.
 
-Open up a browser to http://localhost:8080/click2call/. 
+Open up a browser to http://localhost:8080/Click2CallAsync/. 
 
-If you have no registered SIp clients you will be asked to register at least two.
+If you have no registered SIP clients you will be asked to register at least two.
 
 Configure your SIP clients to use the sip servlets server as a register and proxy. (ip address : 127.0.0.1, port: 5080)
 
-After the registration you will see a table where each cell will initiate a call between the corresponding clients.
-
-You can also navigate to http://localhost:8080/click2call/simplecall.html, which is a simplified version that doesn't require registered clients.
-
-You will see the index page where you can enter two SIP URIs. 
-
-Enter the URIs of the two SIP phones you just started and click "Submit".
-The SIP phones don't have to be registered.
+By default it will accept any password, see below for instructions on how to enable security and authentication.  After the registration you will see a table where each cell will initiate a call between the corresponding clients.
 
 After you pick up both phones the RTP session starts.
