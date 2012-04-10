@@ -2,7 +2,7 @@
 
 [Welcome]
 
-[http://sourceforge.net/projects/mobicents/files/Mobicents%20Sip%20Servlets/ Downloads]
+[Downloads Downloads]
 
 [http://code.google.com/p/sipservlets/issues/list?can=2&q=Roadmap%3DDate+OR+Roadmap%3DIssue+OR+Roadmap%3DFix&sort=priority+MSS&groupby=MSS&colspec=Summary+Type+Status&x=roadmap&y=MSS&mode=grid&cells=tiles Roadmap]
 
