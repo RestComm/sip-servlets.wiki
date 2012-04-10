@@ -1,0 +1,14 @@
+#summary Mobicents SIP Servlets Downloads Page
+#labels Downloads
+
+=Disclaimer=
+
+Mobicents is an open source community project supported by its members on a voluntary basis.
+
+Any questions or comments can be posted on the public Users Forum.
+
+For Commercial Support please refer to our [http://telestax.com/services/ TeleStax Services] page.
+
+=Downloads=
+
+[http://sourceforge.net/projects/mobicents/files/Mobicents%20Sip%20Servlets/Mobicents%20Sip%20Servlets%201.7.0.FINAL Mobicents SIP Servlets Downloads]
