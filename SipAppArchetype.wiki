@@ -173,7 +173,7 @@ You can now start the container and make a call using your favorite SIP Client
 _Please note the call will probably be terminated right away since this example doesn't handle the Media Part and usually SIP Clients terminate the call if the media path can't be established_
 
 
-= TroubleShooting =
+= Troubleshooting =
 
 In case a new version of the maven sipapp archetype has been recently released and is not yet synched to the Maven Central Repository, the oss.sonatype.org maven repository has to be added to the maven global configuration to be able to fetch the archetype. This is achieved by adding the following profile to your M2_HOME/conf/settings.xml
 
