@@ -22,6 +22,8 @@
 
 =Examples=
 
+[My first Application SipAppArchetype]
+
 [Examples Examples]
 
 =Contribute=
