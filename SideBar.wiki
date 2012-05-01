@@ -22,7 +22,7 @@
 
 =Examples=
 
-[My first Application SipAppArchetype]
+[SipAppArchetype My first Application]
 
 [Examples Examples]
 
