@@ -1,4 +1,4 @@
-#summary Diameter Ro/Rf
+#summary a Diameter Ro/Rf service that performs online call charging.
 
 = Service Description =
 
