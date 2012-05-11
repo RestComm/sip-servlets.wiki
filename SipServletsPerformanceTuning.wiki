@@ -10,6 +10,6 @@ At JUDCon 2011, Jean Deruelle and Naoki Nishihara presented best practices for t
 The presentation is published on `SlideShare`:
 http://slidesha.re/vT0G9V
 
-The [https://mobicents.ci.cloudbees.com/job/Mobicents-SipServlets-Release/ws/documentation/html_single/index.html#bp-Best_Practices_Perf_Tips Performance User Guide] does provide handful information as well
+The [https://mobicents.ci.cloudbees.com/job/Mobicents-SipServlets-Release/lastSuccessfulBuild/artifact/documentation/html_single/index.html#bp-Best_Practices_Perf_Tips Performance User Guide] does provide handful information as well
 
 This Wiki page is the placeholder for future comments and contributions related to SIP Servlets performance tuning.
