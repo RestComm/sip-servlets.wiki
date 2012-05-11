@@ -12,4 +12,6 @@ http://slidesha.re/vT0G9V
 
 The [https://mobicents.ci.cloudbees.com/job/Mobicents-SipServlets-Release/lastSuccessfulBuild/artifact/documentation/html_single/index.html#bp-Best_Practices_Perf_Tips Performance User Guide] does provide handful information as well
 
+[https://groups.google.com/d/topic/mobicents-public/HX1Oj8H0c_M/discussion  Another thread] on the google group can provide good insights
+
 This Wiki page is the placeholder for future comments and contributions related to SIP Servlets performance tuning.
