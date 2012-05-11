@@ -8,7 +8,7 @@
 
 =Documentation=
 
-[https://mobicents.ci.cloudbees.com/job/Mobicents-SipServlets-Release/ws/documentation/html_single/index.html Community User Guide]
+[https://mobicents.ci.cloudbees.com/job/Mobicents-SipServlets-Release/lastSuccessfulBuild/artifact/documentation/html_single/index.html Community User Guide]
 
 [http://ci.jboss.org/jenkins/view/Mobicents/job/MobicentsBooks/lastSuccessfulBuild/artifact/api-docs/jsr289/javadocs/index.html SIP Servlets 1.1 Javadoc]
 
