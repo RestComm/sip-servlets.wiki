@@ -158,6 +158,13 @@ Describe the code to be reviewed, its purpose, and paste in the URL for the rele
 
 The code will be reviewed on the contributor's clone - if any further changes are suggested, a couple of iterations might be needed so the contributor will need to modify the code again, commit, push and comment on the issue.
 
-Once the change is approved, a committer of Mobicents SIP Servlets will merge it back into the main repository.
+Once the change is approved, a committer of Mobicents SIP Servlets will merge it back into the main repository with the following commands.
+
+{{{
+git checkout -b feature-branch
+git pull https://code.google.com/r/jeanderuelle-test-fork/ feature-branch
+git checkout master
+git merge feature-branch
+}}}
 
 Even though this may sound complicated, this process makes code reviews easier and allows a lot of people to work on changes in parallel.
