@@ -128,7 +128,7 @@ If the main repository has evolved since your last push to your clone repository
 You need to add a remote via which you will identify the upstream repository:
 
 {{{
-git remote add upstream https://code.google.com/p/playn/
+git remote add upstream https://code.google.com/p/sipservlets
 }}}
 
 Now whenever you want to merge upstream changes into your clone, do the following:
