@@ -97,7 +97,7 @@ git commit -a -m "commit message"
 
 _*IMPORTANT*:Please use the Google Code integration to use the commit message to tie the commits to the Issue you're working on. More information on that can be found at http://code.google.com/p/support/wiki/IssueTracker#Integration_with_version_control_
 
-_*IMPORTANT*: When your change is pulled into the main PlayN source, the change description that you entered here will show up as changes in the main PlayN source, so please use a meaningful description - fixing bug, making changes, etc. are not ok, please instead use something like fixing transform bug caused by NPE, etc. so that it makes sense in the context of PlayN as a whole, not just your clone._
+_*IMPORTANT*: When your change is pulled into the main Mobicents SIP Servlets source, the change description that you entered here will show up as changes in the main Mobicents SIP Servlets source, so please use a meaningful description - fixing bug, making changes, etc. are not ok, please instead use something like fixing transform bug caused by NPE, etc. so that it makes sense in the context of Mobicents SIP Servlets as a whole, not just your clone._
 
 If you have any new files, make sure to use the following command before committing
 
