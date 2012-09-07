@@ -10,9 +10,9 @@
 
 [https://mobicents.ci.cloudbees.com/job/Mobicents-SipServlets-Release/lastSuccessfulBuild/artifact/documentation/html_single/index.html Community User Guide]
 
-[http://ci.jboss.org/jenkins/view/Mobicents/job/MobicentsBooks/lastSuccessfulBuild/artifact/api-docs/jsr289/javadocs/index.html SIP Servlets 1.1 Javadoc]
+[https://mobicents.ci.cloudbees.com/job/Mobicents-SipServlets-Release/lastSuccessfulBuild/artifact/documentation/jsr289-apidocs/javadocs/index.html SIP Servlets 1.1 Javadoc]
 
-[http://ci.jboss.org/jenkins/view/Mobicents/job/MobicentsBooks/lastSuccessfulBuild/artifact/api-docs/jsr289/extensions/index.html Mobicents SIP Servlets Extensions Javadoc]
+[https://mobicents.ci.cloudbees.com/job/Mobicents-SipServlets-Release/lastSuccessfulBuild/artifact/documentation/jsr289-extensions-apidocs/index.html Mobicents SIP Servlets Extensions Javadoc]
 
 =Frameworks=
 
