@@ -40,7 +40,7 @@ from the svn repository. Just call mvn clean install war:inplace to create the w
 
 == MSS Client ==
 
-Configure your Diameter client under MSS with the following:
+Configure your Diameter client in  $JBOSS_HOME/server/default/deploy/mobicents-diameter-mux-sar-jboss-5-*.FINAL.sar/config/jdiameter-config.xml under MSS with the following:
 
 {{{
 <?xml version="1.0"?>
