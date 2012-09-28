@@ -18,7 +18,7 @@ Here is our list of examples that also helps us testing out our implementation, 
 
 = Advanced Examples =
 
-  * [MSSJBoss5Examples Examples for Mobicents Sip Servlets on JBoss AS 5.x] only showcasing Media (JSR 309 based) and Diameter/IMS are also available
+  * [MSSJBoss5Examples Examples for Mobicents Sip Servlets on JBoss AS 7.x] only showcasing Media (JSR 309 based) and Diameter/IMS are also available
 
 = Java EE6/Servlet 3.0 Examples =
 
