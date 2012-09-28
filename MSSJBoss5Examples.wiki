@@ -1,6 +1,6 @@
 #summary Advanced Examples
 
-Here is our list of adanced examples showcasing Media (JSR 309 based) and Diameter integration that will work only on Mobicents Sip Servlets for JBoss 5.x version :
+Here is our list of adanced examples showcasing Media (JSR 309 based) and Diameter integration that will work only on Mobicents Sip Servlets for JBoss 7.x version :
 
   * [AlertingApplication Alerting Application] : a sip servlet application showing how to use media capabilities (Media playback, Text to Speech, DTMF detection) and SMS sending through a Provider
   * [MediaDemo Media JSR-309 Demo] : a sip servlet application showing how to use media capabilities defined in JSR 309 (Announcements, TTS, Recording, DTMF detection).
