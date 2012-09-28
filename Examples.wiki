@@ -5,10 +5,10 @@ For testing against the examples you'll need to use some SIP softphones. We test
 
 = Generic Examples =
 
-Here is our list of examples that also helps us testing out our implementation, those examples will work on all versions of Mobicents Sip Servlets (Tomcat 6, 7,JBoss 5.x and JBoss 7.x) :
+Here is our list of examples that also helps us testing out our implementation, those examples will work on all versions of Mobicents Sip Servlets (Tomcat 7 and JBoss AS 7.x) :
 
   * [https://mobicents.ci.cloudbees.com/job/Mobicents-SipServlets-Release/lastSuccessfulBuild/artifact/documentation/html_single/index.html#sfss-The_Call-Blocking_Service Call Blocking] : UAS application
-  * [https://mobicents.ci.cloudbees.com/job/Mobicents-SipServlets-Release/lastSuccessfulBuild/artifact/documentation/html_single/index.html#sfss-The_Call-Forwarding_Service CallForwarding Call Forwarding] : B2BUA application
+  * [https://mobicents.ci.cloudbees.com/job/Mobicents-SipServlets-Release/lastSuccessfulBuild/artifact/documentation/html_single/index.html#sfss-The_Call-Forwarding_Service CallForwarding] : B2BUA application
   * The two previous examples can be composed and become a new application known as [https://mobicents.ci.cloudbees.com/job/Mobicents-SipServlets-Release/lastSuccessfulBuild/artifact/documentation/html_single/index.html#sfss-The_Call-Controller_Service  Call Controller]
   * [SpeedDial Speed Dial] : proxy application
   * [https://mobicents.ci.cloudbees.com/job/Mobicents-SipServlets-Release/lastSuccessfulBuild/artifact/documentation/html_single/index.html#sfss-The_Location_Service Location Service] : proxy application
