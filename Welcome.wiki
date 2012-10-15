@@ -1,4 +1,7 @@
-Mobicents SIP Servlets delivers a consistent, open platform on which to develop and deploy portable and distributable SIP and Converged JEE services.  It is the first open source certified implementation of the SIP Servlet v1.1 (JSR 289 Spec) on top of Tomcat & JBoss containers and strive to feature best performances, security, foster innovation and develop interoperability standards between Sip Servlets and JSLEE so that applications may exploit the strengths of both. The [http://code.google.com/p/jain-sip/ JAIN-SIP Reference implementation] is leveraged as the SIP stack and Mobicents JAIN SLEE is used as the SLEE implementation.
+Mobicents SIP Servlets delivers a consistent, open platform on which to develop and deploy portable and distributable SIP and Converged JEE services.  It is the first open source certified implementation of the SIP Servlet v1.1 (JSR 289 Spec) on top of Tomcat & JBoss containers and strive to feature best performances, security, foster innovation with HTML5 WebRTC 
+
+http://wiki.sipservlets.googlecode.com/git/images/MSS%20WebSockets%20 Stack.jpg
+
 Following is the list of features making it one of the best open source Sip Servlets 1.1 implementation out there :
 
   * [https://mobicents.ci.cloudbees.com/job/Mobicents-SipServlets-Release/lastSuccessfulBuild/artifact/documentation/html_single/index.html#ssea-SIP_Servlet_Example_Applications More than 15 examples] covering all imporant features to boostrap you real fast
