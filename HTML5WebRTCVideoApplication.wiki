@@ -23,7 +23,7 @@ You will need to use Google Chrome 22+ with Mobicents HTML5 WebRTC Client.
 
 In chrome://flags , *Enable PeerConnection*, *Enable Media Source API on <video> elements*, *Enable Encrypted Media Extensions on <video> elements* features and restart the browser.
 
-= Details =
+= Running the Example =
 
 Install the latest version of Mobicents SIP Servlets and start it, [https://mobicents.ci.cloudbees.com/job/Mobicents-SipServlets-Release/lastSuccessfulBuild/artifact/documentation/html_single/index.html#sssicar-SIP_Servlets_Server-Installing_Configuring_and_Running see our User Guide].
 
