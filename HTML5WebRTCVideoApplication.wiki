@@ -1,4 +1,5 @@
 #summary Showcase how to use the new HTML5 WebRTC Video Application
+#labels HTML5,WebRTC
 
 = Introduction =
 
@@ -18,17 +19,22 @@ Install the latest version of Mobicents SIP Servlets and start it, [https://mobi
 
 Be aware that you need to start Mobicents SIP Servlets 2.0.0.Final+ on a network interface so that it is accessible from the network :
 
-  * For JBoss AS 7, use $JBOSS_HOME/bin./standalone.sh -c standalone-sip.xml -b <ip_address>
+  * For JBoss AS 7, use {{{ $JBOSS_HOME/bin./standalone.sh -c standalone-sip.xml -b <ip_address> }}}
 
-  * For Tomcat 7, modify the $CATALINA_HOME/conf/server.xml and change the connectors' IP Address attribute to your network IP Address
+  * For Tomcat 7, modify the {{{ $CATALINA_HOME/conf/server.xml }}} and change the connectors' IP Address attribute to your network IP Address
 
-Once the Server is up and running, got to http://<ip_address>:8080/websockets-sip-servlet/jain-sip/MobicentsWebClient.jsp from one computer and register with the default name, then go to the same URL from the browser of a different computer (make sure the Requirements Section above is completed as well)
+Once the Server is up and running, got to {{{ http://<ip_address>:8080/websockets-sip-servlet/jain-sip/MobicentsWebClient.jsp }}} from one computer and register with the default name, then go to the same URL from the browser of a different computer (make sure the Requirements Section above is completed as well)
 and register with a different user name (by example telestax2) then click on the *Call* button to call the first computer
+
+_Note: the Application also contains SipML5 to test interoperability with other HTML5 WebRTC Clients_
 
 = ScreenShots and Live Demo =
 
+== Live Video Call =
+
 [https://www.facebook.com/photo.php?v=10151168634524654 Live Video Call] from Brazil at Mobicents Summit 2012 in Rio with the Orange Labs team, the research and innovation centre of France Telecom-Orange, in France 
 
+== ScreenShots ==
 
 http://wiki.sipservlets.googlecode.com/git/images/WebRTC_Live_Call.png
 
