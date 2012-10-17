@@ -22,6 +22,8 @@
 
 =Examples=
 
+[HTML5WebRTCVideoApplication HTML5 WebRTC Video Application]
+
 [SipAppArchetype My First Application]
 
 [Examples Examples]
