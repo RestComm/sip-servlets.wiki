@@ -7,6 +7,16 @@ Mobicents is bringing realtime communications (voice & video) to your Browser us
 
 The Mobicents HTML5 WebRTC Client allows you to make video calls from/to any Web Browser supporting [http://webrtc.org WebRTC], (only Google Chrome supports it so far but all major browsers should support it in the next 6 months) as well as SIP Endpoints.
 
+= Technology =
+
+== Client Side ==
+
+The [http://code.google.com/p/sipservlets/source/browse/#git%2Fsip-servlets-examples%2Fwebsocket-b2bua%2Fsrc%2Fmain%2Fsipapp%2Fjain-sip Client Side of the application] was built using Twitter Boostrap for the UI, jQuery for the javascript interactions and [http://code.google.com/p/jain-sip/ JAIN SIP JS] for establishing the Call Sessions through [http://tools.ietf.org/html/draft-ietf-sipcore-sip-websocket-04 SIP Over WebSockets]. 
+
+== The Server Side ==
+
+JAIN SIP JS communicates with Mobicents SIP Servlets JAIN SIP Stack which supports [http://tools.ietf.org/html/draft-ietf-sipcore-sip-websocket-04 SIP Over WebSockets]. The [http://code.google.com/p/sipservlets/source/browse/sip-servlets-examples/websocket-b2bua/src/main/java/org/mobicents/servlet/sip/example/WebSocketB2BUASipServlet.java Server Side Application] is a standard simple Back To Back User Agent that handles the SIP Over WebSockets Transport transparently and can bridge to any SIP EndPoint
+
 = Requirements =
 
 You will need to use Google Chrome 22+ with Mobicents HTML5 WebRTC Client. 
