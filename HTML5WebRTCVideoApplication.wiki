@@ -1,5 +1,5 @@
 #summary Showcase how to use the new HTML5 WebRTC Video Application
-#labels HTML5,WebRTC
+#labels HTML5,WebRTC,SIPOverWebSockets
 
 = Introduction =
 
