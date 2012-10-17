@@ -1,0 +1,37 @@
+#summary Showcase how to use the new HTML5 WebRTC Video Application
+
+= Introduction =
+
+Mobicents is bringing realtime communications (voice & video) to your Browser using HTML5 [http://webrtc.org WebRTC]!
+
+The Mobicents HTML5 WebRTC Client allows you to make video calls from/to any Web Browser supporting [http://webrtc.org WebRTC], (only Google Chrome supports it so far but all major browsers should support it in the next 6 months) as well as SIP Endpoints.
+
+= Requirements =
+
+You will need to use Google Chrome 22+ with Mobicents HTML5 WebRTC Client. 
+
+In chrome://flags , *Enable PeerConnection*, *Enable Media Source API on <video> elements*, *Enable Encrypted Media Extensions on <video> elements* features and restart the browser.
+
+= Details =
+
+Install the latest version of Mobicents SIP Servlets and start it, [https://mobicents.ci.cloudbees.com/job/Mobicents-SipServlets-Release/lastSuccessfulBuild/artifact/documentation/html_single/index.html#sssicar-SIP_Servlets_Server-Installing_Configuring_and_Running see our User Guide].
+
+Be aware that you need to start Mobicents SIP Servlets 2.0.0.Final+ on a network interface so that it is accessible from the network :
+
+  * For JBoss AS 7, use $JBOSS_HOME/bin./standalone.sh -c standalone-sip.xml -b <ip_address>
+
+  * For Tomcat 7, modify the $CATALINA_HOME/conf/server.xml and change the connectors' IP Address attribute to your network IP Address
+
+Once the Server is up and running, got to http://<ip_address>:8080/websockets-sip-servlet/jain-sip/MobicentsWebClient.jsp from one computer and register with the default name, then go to the same URL from the browser of a different computer (make sure the Requirements Section above is completed as well)
+and register with a different user name (by example telestax2) then click on the *Call* button to call the first computer
+
+= ScreenShots and Live Demo =
+
+[https://www.facebook.com/photo.php?v=10151168634524654 Live Video Call] from Brazil at Mobicents Summit 2012 in Rio with the Orange Labs team, the research and innovation centre of France Telecom-Orange, in France 
+
+
+http://wiki.sipservlets.googlecode.com/git/images/WebRTC_Live_Call.png
+
+http://wiki.sipservlets.googlecode.com/git/images/WebRTC_Incoming_Call.png
+
+http://wiki.sipservlets.googlecode.com/git/images/WebRTC_Hangup.png
