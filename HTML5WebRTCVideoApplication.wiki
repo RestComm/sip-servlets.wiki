@@ -28,13 +28,13 @@ and register with a different user name (by example telestax2) then click on the
 
 _Note: the Application also contains SipML5 to test interoperability with other HTML5 WebRTC Clients_
 
-= ScreenShots and Live Demo =
+= Screenshots and Live Demo =
 
 == Live Video Call =
 
 [https://www.facebook.com/photo.php?v=10151168634524654 Live Video Call] from Brazil at Mobicents Summit 2012 in Rio with the Orange Labs team, the research and innovation centre of France Telecom-Orange, in France 
 
-== ScreenShots ==
+== Screenshots ==
 
 http://wiki.sipservlets.googlecode.com/git/images/WebRTC_Live_Call.png
 
