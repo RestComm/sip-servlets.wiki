@@ -29,7 +29,7 @@ Your contributions will be acknowledged individually in the code (as a comment) 
 
 In order to become a contributor with write access to the code, you will need to have demonstrated an understanding of the codebase and testsuite by participating in the design discussions and submitting patches for bugs/enchancements before we will grant developer access.
 
-Contributing to Mobicents requires you to accept [http://telestax.com/open-source/ the TeleStax Contributor Agreement] (bottom of the page).
+Contributing to Mobicents requires you to accept [http://telestax.com/opensource/ the TeleStax Contributor Agreement] (bottom of the page).
 
 Next, Start Contributing by following the [Contribute#How_to_check_out,_change,_review,_and_commit_code Contribution Process below]
 
