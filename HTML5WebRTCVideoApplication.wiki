@@ -39,7 +39,7 @@ Be aware that you need to start Mobicents SIP Servlets 2.0.0.Final+ on a network
 
   * For Tomcat 7, modify the {{{ $CATALINA_HOME/conf/server.xml }}} and change the connectors' IP Address attribute to your network IP Address
 
-Once the Server is up and running, got to {{{ http://<ip_address>:8080/websockets-sip-servlet/jain-sip/MobicentsWebClient.jsp }}} from one computer and register with the default name, then go to the same URL from the browser of a different computer (make sure the Requirements Section above is completed as well)
+Once the Server is up and running, got to {{{ http://<ip_address>:8080/websockets-sip-servlet/MobicentsWebRTCPhone/MobicentsWebRTCPhoneView.html }}} from one computer and register with the default name, then go to the same URL from the browser of a different computer (make sure the Requirements Section above is completed as well)
 and register with a different user name (by example telestax2) then click on the *Call* button to call the first computer
 
 _Note: the Application also contains SipML5 to test interoperability with other HTML5 WebRTC Clients_
