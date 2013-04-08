@@ -19,9 +19,9 @@ JAIN SIP JS communicates with Mobicents SIP Servlets JAIN SIP Stack which suppor
 
 = Requirements =
 
-== Google Chrome 23 ==
+== Google Chrome 23+ ==
 
-WebRTC is enabled by default in Google Chrome 23, so no specific setup is required, however the latest Mobicents HTML5 WebRTC Client Web Application War Snapshot from https://oss.sonatype.org/content/repositories/snapshots/org/mobicents/servlet/sip/examples/websockets-sip-servlet/2.1.0-SNAPSHOT/ has to be used to cope with non backward compatible changes to the WebRTC API that occurred between version 22 and 23 from Google Chrome
+WebRTC is enabled by default in Google Chrome 23, so no specific setup is required, however since the release of Mobicents SIP Servlets 2.0.0.FINAL, Google Chrome WebRTC APIs have evolved and had non backward compatible changes to the WebRTC APIs that occurred between version 22 and 26 (at the time of latest update), so make sure to use our latest SNAPSHOT release from https://mobicents.ci.cloudbees.com/job/Mobicents-SipServlets-Release/lastSuccessfulBuild/artifact/
 
 == Google Chrome 22 ==
 
