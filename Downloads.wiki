@@ -11,4 +11,4 @@ For *Commercial Support* please refer to our [http://telestax.com/services/ Tele
 
 =Try it out!=
 
-[https://aws.amazon.com/marketplace/pp/B00G9G94JW/ref=srh_res_product_title?ie=UTF8&sr=0-3&qid=1383128640630#support SIP Servlets AMI on Amazon EC2 Marketplace SIP Servlets AMI on Amazon Marketplace]
+[https://aws.amazon.com/marketplace/pp/B00G9G94JW/ref=srh_res_product_title?ie=UTF8&sr=0-3&qid=1383128640630#support SIP Servlets AMI on Amazon EC2 Marketplace]
