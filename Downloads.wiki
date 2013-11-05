@@ -9,6 +9,6 @@ Any questions or comments can be posted on the [http://groups.google.com/group/m
 
 For *Commercial Support* please refer to our [http://telestax.com/services/ TeleStax Services] page.
 
-=Downloads=
+=Try it out!=
 
-[http://sourceforge.net/projects/mobicents/files/Mobicents%20Sip%20Servlets/Mobicents%20Sip%20Servlets%202.0.0.FINAL Mobicents SIP Servlets Downloads]
+[SIP Servlets AMI on Amazon EC2 Marketplace SIP Servlets AMI on Amazon Marketplace]
