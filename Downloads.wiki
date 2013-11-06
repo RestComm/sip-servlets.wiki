@@ -15,4 +15,6 @@ For *Commercial Support* please refer to our [http://telestax.com/services/ Tele
 
 =Downloads=
 
-Get the latest snapshot community release at https://mobicents.ci.cloudbees.com/job/Mobicents-SipServlets-Release/
+Get the latest stable product from http://www.telestax.com/products/
+
+Get the latest snapshot community release at https://mobicents.ci.cloudbees.com/job/Mobicents-SipServlets-Release/ 
