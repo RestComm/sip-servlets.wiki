@@ -9,6 +9,10 @@ Any questions or comments can be posted on the [http://groups.google.com/group/m
 
 For *Commercial Support* please refer to our [http://telestax.com/services/ TeleStax Services] page.
 
-=Try it out!=
+=Try it out on Amazon Web Services !=
 
 [https://aws.amazon.com/marketplace/pp/B00G9G94JW/ref=srh_res_product_title?ie=UTF8&sr=0-3&qid=1383128640630#support SIP Servlets AMI on Amazon EC2 Marketplace]
+
+=Downloads=
+
+Get the latest snapshot community release at https://mobicents.ci.cloudbees.com/job/Mobicents-SipServlets-Release/
