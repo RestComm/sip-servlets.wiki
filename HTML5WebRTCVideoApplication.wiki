@@ -5,55 +5,40 @@
 
 Mobicents SIP Servlets is bringing realtime communications (voice & video) to your Browser using HTML5 [http://webrtc.org WebRTC] and [http://tools.ietf.org/html/draft-ietf-sipcore-sip-websocket-04 SIP Over WebSockets] ! See *[http://vimeo.com/51744602 the Video of the Demo] !*
 
-The Mobicents HTML5 WebRTC Client allows you to make video calls from/to any Web Browser supporting [http://webrtc.org WebRTC], (only Google Chrome supports it so far but all major browsers should support it in the next 6 months) as well as SIP Endpoints.
+The Mobicents HTML5 WebRTC Client allows you to make video calls from/to any Web Browser supporting [http://webrtc.org WebRTC], ( (only Google Chrome Firefox and Opera supports it so far but some plugins exists to enable it on IE and Safari) as well as SIP Endpoints.
 
 = Technology =
 
 == Client Side ==
 
-The [http://code.google.com/p/sipservlets/source/browse/#git%2Fsip-servlets-examples%2Fwebsocket-b2bua%2Fsrc%2Fmain%2Fsipapp%2Fjain-sip Client Side of the application] was built using Twitter Boostrap for the UI, jQuery for the javascript interactions and [http://code.google.com/p/jain-sip/ JAIN SIP JS] for establishing the Call Sessions through [http://tools.ietf.org/html/draft-ietf-sipcore-sip-websocket-04 SIP Over WebSockets]. 
+The [http://code.google.com/p/sipservlets/source/browse/#git%2Fsip-servlets-examples%2Fwebsocket-b2bua%2Fsrc%2Fmain%2Fsipapp%2Fjain-sip Client Side of the application] was built using Twitter Boostrap for the UI, jQuery for the javascript interactions and [http://code.google.com/p/webrtcomm/ WebRTComm] for establishing the Call Sessions through [http://tools.ietf.org/html/rfc7118 SIP Over WebSockets]. 
 
 == The Server Side ==
 
-JAIN SIP JS communicates with Mobicents SIP Servlets JAIN SIP Stack which supports [http://tools.ietf.org/html/draft-ietf-sipcore-sip-websocket-04 SIP Over WebSockets]. The [http://code.google.com/p/sipservlets/source/browse/sip-servlets-examples/websocket-b2bua/src/main/java/org/mobicents/servlet/sip/example/WebSocketB2BUASipServlet.java Server Side Application] is a standard simple Back To Back User Agent that handles the SIP Over WebSockets Transport transparently and can bridge to any SIP EndPoint
+WebRTComm communicates with Mobicents SIP Servlets JAIN SIP Stack which supports [http://tools.ietf.org/html/rfc7118 SIP Over WebSockets]. The [http://code.google.com/p/sipservlets/source/browse/sip-servlets-examples/websocket-b2bua/src/main/java/org/mobicents/servlet/sip/example/WebSocketB2BUASipServlet.java Server Side Application] is a standard simple Back To Back User Agent that handles the SIP Over WebSockets Transport transparently and can bridge to any SIP EndPoint
 
 = Requirements =
 
-== Google Chrome 23+ and FireFox 22+ ==
+== Google Chrome 36+ and FireFox 22+ ==
 
-WebRTC is enabled by default in Google Chrome 23+ and in FireFox 22+, so no specific setup is required, however since the release of Mobicents SIP Servlets 2.0.0.FINAL, Google Chrome WebRTC APIs have evolved and had non backward compatible changes to the WebRTC APIs that occurred between version 22 and 26 (at the time of latest update), so make sure to use our latest SNAPSHOT release from https://mobicents.ci.cloudbees.com/job/Mobicents-SipServlets-Release/lastSuccessfulBuild/artifact/
-
-== Google Chrome 22 ==
-
-With the default Mobicents HTML5 WebRTC Client shipped with MSS 2.0.0.Final release, you have to use Google Chrome 22+. 
-
-In chrome://flags , *Enable PeerConnection*, *Enable Media Source API on <video> elements*, *Enable Encrypted Media Extensions on <video> elements* features and restart the browser.
+WebRTC is enabled by default in Google Chrome, FireFox and Opera, so no specific setup is required, however since the release of Mobicents SIP Servlets 3.0.0, so make sure to use our latest releases from https://mobicents.ci.cloudbees.com/job/Mobicents-SipServlets-Release/lastSuccessfulBuild/artifact/
 
 = Running the Example =
 
 Install the latest version of Mobicents SIP Servlets and start it, [https://mobicents.ci.cloudbees.com/job/Mobicents-SipServlets-Release/lastSuccessfulBuild/artifact/documentation/html_single/index.html#sssicar-SIP_Servlets_Server-Installing_Configuring_and_Running see our User Guide].
 
-Be aware that you need to start Mobicents SIP Servlets 2.0.0.Final+ on a network interface so that it is accessible from the network :
+Be aware that you need to start Mobicents SIP Servlets on a network interface so that it is accessible from the network :
 
   * For JBoss AS 7, use {{{ $JBOSS_HOME/bin./standalone.sh -c standalone-sip.xml -b <ip_address> }}}
 
   * For Tomcat 7, modify the {{{ $CATALINA_HOME/conf/server.xml }}} and change the connectors' IP Address attribute to your network IP Address
 
-Once the Server is up and running, got to {{{ http://<ip_address>:8080/websockets-sip-servlet/MobicentsWebRTCPhone/MobicentsWebRTCPhoneView.html }}} from one computer and register with the default name, then go to the same URL from the browser of a different computer (make sure the Requirements Section above is completed as well)
-and register with a different user name (by example telestax2) then click on the *Call* button to call the first computer
-
-_Note: the Application also contains SipML5 to test interoperability with other HTML5 WebRTC Clients_
+Once the Server is up and running, got to {{{ http://<ip_address>:8080/websockets-sip-servlet }}} from one computer and register with the default name, then go to the same URL from the browser of a different computer (make sure the Requirements Section above is completed as well)
+and register with a different user name (by example bob). Then it's like SKype. Type the name of your buddy in the input field (Add Room) and click on the + sign. Then click on the buddy you just added and start chatting or calling
+You can follow instructions at http://www.telestax.com/livechat-and-video-call-with-restcomm/
 
 = Screenshots and Live Demo =
 
 == Live Video Call =
 
 [https://www.facebook.com/photo.php?v=10151168634524654 Live Video Call] from Brazil at Mobicents Summit 2012 in Rio with the Orange Labs team, the research and innovation centre of France Telecom-Orange, in France 
-
-== Screenshots ==
-
-http://wiki.sipservlets.googlecode.com/git/images/WebRTC_Live_Call.png
-
-http://wiki.sipservlets.googlecode.com/git/images/WebRTC_Incoming_Call.png
-
-http://wiki.sipservlets.googlecode.com/git/images/WebRTC_Hangup.png
