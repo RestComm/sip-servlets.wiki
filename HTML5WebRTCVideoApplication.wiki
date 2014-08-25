@@ -21,7 +21,7 @@ WebRTComm communicates with Mobicents SIP Servlets JAIN SIP Stack which supports
 
 == Google Chrome 36+ and Firefox 22+ ==
 
-WebRTC is enabled by default in Google Chrome, FireFox and Opera, so no specific setup is required, however since the release of Mobicents SIP Servlets 3.0.0, so make sure to use our latest releases from https://mobicents.ci.cloudbees.com/job/Mobicents-SipServlets-Release/lastSuccessfulBuild/artifact/
+WebRTC is enabled by default in Google Chrome, FireFox and Opera, so no specific setup is required, however since the release of Mobicents SIP Servlets 2.1.547, so make sure to use our latest releases from https://mobicents.ci.cloudbees.com/job/Mobicents-SipServlets-Release/lastSuccessfulBuild/artifact/
 
 = Running the Example =
 
