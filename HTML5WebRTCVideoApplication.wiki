@@ -1,6 +1,8 @@
 #summary Showcase how to use the new HTML5 WebRTC Video Application
 #labels HTML5,WebRTC,SIPOverWebSockets
 
+http://telestax.wpengine.netdna-cdn.com/wp-content/uploads/2014/06/alice_and_bob_video_call.jpg
+
 = Introduction =
 
 Mobicents SIP Servlets is bringing realtime communications (voice & video) to your Browser using HTML5 [http://webrtc.org WebRTC] and [http://tools.ietf.org/html/draft-ietf-sipcore-sip-websocket-04 SIP Over WebSockets] ! See *[http://vimeo.com/51744602 the Video of the Demo] !*
