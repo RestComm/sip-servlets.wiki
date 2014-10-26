@@ -15,8 +15,8 @@ For *Commercial Support* please refer to our [http://telestax.com/services/ Tele
 
 =Downloads=
 
-Get the latest stable community release at https://mobicents.ci.cloudbees.com/job/Mobicents-SipServlets-Release/547/artifact/
+Get the latest stable community release at https://github.com/Mobicents/sip-servlets/releases
 
-Get the latest snapshot community release at https://mobicents.ci.cloudbees.com/job/Mobicents-SipServlets-Release/lastSuccessfulBuild/artifact/ 
+Get the latest snapshot community release (pre release) at https://github.com/Mobicents/sip-servlets/releases
 
 Get the latest stable commercial product from http://www.telestax.com/products/
