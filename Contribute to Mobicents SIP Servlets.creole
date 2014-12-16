@@ -1,4 +1,4 @@
-= Contribute to Mobicents =
+= Contribute to Mobicents SIP Servlets =
 
 Multiple types of contributions are possible :
 
