@@ -1,5 +1,3 @@
-#summary Alerting Application Example
-
 = Service Description =
 
 Application that can be used to alert a phone number that an event has occured.
@@ -29,7 +27,7 @@ Each Servlet for a Communication Channel takes the mandatory following arguments
 Download the latest version of the war file corresponding to this example from [https://oss.sonatype.org/content/groups/public/org/mobicents/servlet/sip/examples/alerting-app/ here]
 
 Drop the downloaded war file into your tomcat_home/webapps directory or jboss_home/server/default/deploy directory
-Get the [http://sipservlets.googlecode.com/git/sip-servlets-examples/alerting-app/alerting-app-dar.properties corresponding dar configuration file].
+Get the [https://github.com/Mobicents/sip-servlets/blob/master/sip-servlets-examples/alerting-app/alerting-app-dar.properties corresponding dar configuration file].
 
 To understand what the dar configuration file is used for, check the Application Router Documentation .
 
@@ -42,7 +40,7 @@ You can now run your container (Tomcat or Jboss).
  
 == From the source ==
 
-Please check out the speed dial example located under [http://code.google.com/p/sipservlets/source/browse/#git%2Fsip-servlets-examples%2Fclick-to-call this location]
+Please check out the speed dial example located under [https://github.com/Mobicents/sip-servlets/blob/master/sip-servlets-examples/click-to-call this location]
 from the svn repository. Just call mvn clean install war:inplace to create the war file in the target directory
 
 = How to play with it =
