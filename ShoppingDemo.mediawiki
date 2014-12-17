@@ -1,10 +1,8 @@
-#summary Shopping Demo Java EE Example.
-
-_The purpose here is to demonstrate integration with more technologies and protocols than just SIP and HTTP.
+  The purpose here is to demonstrate integration with more technologies and protocols than just SIP and HTTP.
 It is a Converged JEE Application showing SEAM & JEE integration and Media integration with TTS and DTMF support.
-This application only works on a full JEE Container, in other words it will only work on top of Jboss AS and not Tomcat._
+This application only works on a full JEE Container, in other words it will only work on top of Jboss AS and not Tomcat.
 
-_The idea is to have a converged application that shows how JEE application can leverage Sip Servlets to have voice, message and data transfer seamlessly.  This example is built using Seam, Mobicents Sip Servlets and Mobicents Media Server deployed on JBoss AS._
+  The idea is to have a converged application that shows how JEE application can leverage Sip Servlets to have voice, message and data transfer seamlessly.  This example is built using Seam, Mobicents Sip Servlets and Mobicents Media Server deployed on JBoss AS.
 
 = Service Description =
 
@@ -40,7 +38,7 @@ As soon as Admin marks the order for Shipping, call is initiated to User to remi
 Download the latest version of the EAR file corresponding to this example from [https://oss.sonatype.org/content/groups/public/org/mobicents/servlet/sip/examples/shopping-demo-ear-jsr309/ here]
 
 Drop the downloaded war file into your tomcat_home/webapps directory or jboss_home/server/default/deploy directory
-Get the [http://sipservlets.googlecode.com/git/sip-servlets-examples/shopping-demo-jsr309/shopping-demo-dar.properties corresponding dar configuration file].
+Get the [https://github.com/Mobicents/sip-servlets/sip-servlets-examples/shopping-demo-jsr309/shopping-demo-dar.properties corresponding dar configuration file].
 
 To understand what the dar configuration file is used for, check the Application Router Documentation .
 
@@ -53,7 +51,7 @@ You can now run your container (Tomcat or Jboss).
  
 == From the source ==
 
-Please check out the speed dial example located under [http://code.google.com/p/sipservlets/source/browse/#git%2Fsip-servlets-examples%2Fshopping-demo-jsr309 this location]
+Please check out the speed dial example located under [https://github.com/Mobicents/sip-servlets/sip-servlets-examples/shopping-demo-jsr309 this location]
 from the svn repository. Just call mvn clean install war:inplace to create the war file in the target directory
 
 = How to play with it =
