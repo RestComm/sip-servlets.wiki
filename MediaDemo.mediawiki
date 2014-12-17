@@ -25,13 +25,13 @@ This example demonstartes the Announcement, DTMF Detection and Recording capabil
 
 The example is divided in 2 parts :
 
-'Part I'
+'''Part I'''
 
 # Dial 1010 from you SIP Phone (or you can dial 1010tts to test the TTS version of the demo)
 # You will hear an announcement (show casing the announcement capability)
 # Dial a DTMF from your SIP Phone, the DTMF is recognized by the media-jsr309-servlet example and MS is instructed to play corresponding Announcement (show casing the DTMF detection capability of MS)
 
-'Part II'
+'''Part II'''
 
 # Dial 1011 from your SIP Phone
 # You will hear an announcement to start recording
@@ -68,5 +68,5 @@ Then start up Mobicents Sip Servlets.
 
 Just dial the servlet directly as explained in below steps, without any proxy. Tested with Twinkle
 
-  # Dial 1010 to test Announcement and DTMF Detection
-  # Dial 1011 to test Recording
+# Dial 1010 to test Announcement and DTMF Detection
+# Dial 1011 to test Recording
