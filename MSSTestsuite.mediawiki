@@ -1,10 +1,8 @@
-#summary Write a testcase and Run the Test Suite for Mobicents Sip Servlets
-
 = Write a testcase and Run the TestSuite for Mobicents Sip Servlets =
 
 == Add an application to the test suite ==
 
-Copy one of the sample app loacted in http://code.google.com/p/sipservlets/source/browse/#git%2Fsip-servlets-test-suite%2Fapplications and rename it to yourappname.
+Copy one of the sample app loacted in [https://github.com/Mobicents/sip-servlets/sip-servlets-test-suite/applications] and rename it to yourappname.
 Modify it's pom.xml and add yourappname in the modules section of the parent pom.xml located in sip-servlets-test-suite\applications (This allow to build all the applications before running the test suite)
 We will now make it available in eclipse...
 Open up eclipse and go to the sip-servlets-test-suite project, click on the right button then properties.
