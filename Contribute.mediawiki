@@ -1,6 +1,3 @@
-#summary Contribute to Mobicents SIP Servlets
-#labels contribute
-
 = Contribute =
 
 Multiple types of contributions are possible :
