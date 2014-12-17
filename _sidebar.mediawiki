@@ -30,7 +30,7 @@
 
 =Contribute=
 
-[[Contribute | How to Contribute]]
+[[Contribute-to-Mobicents-SIP-Servlets | How to Contribute]]
 
 [[MSSTestsuite | Write a Test/Run the Testsuite]]
 
