@@ -1,6 +1,3 @@
-#summary Performance Tuning Guidelines for SIP Servlets
-#labels sipservlets,performance,tuning
-
 = Performance Tuning =
 
 Performance tuning SIP Servlets applications is a non-trivial exercise that requires good understanding of JVM, Garbage Collection, and SIP Servlet semantics.
