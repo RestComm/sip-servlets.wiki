@@ -1,6 +1,6 @@
   The purpose here is to demonstrate integration with more technologies and protocols than just SIP and HTTP.
-It is a Converged JEE Application showing SEAM & JEE integration and Media integration with TTS and DTMF support.
-This application only works on a full JEE Container, in other words it will only work on top of Jboss AS and not Tomcat.
+  It is a Converged JEE Application showing SEAM & JEE integration and Media integration with TTS and DTMF support.
+  This application only works on a full JEE Container, in other words it will only work on top of Jboss AS and not Tomcat.
 
   The idea is to have a converged application that shows how JEE application can leverage Sip Servlets to have voice, message and data transfer seamlessly.  This example is built using Seam, Mobicents Sip Servlets and Mobicents Media Server deployed on JBoss AS.
 
