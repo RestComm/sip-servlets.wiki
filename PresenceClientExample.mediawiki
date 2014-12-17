@@ -1,14 +1,12 @@
-#summary Presence Client Example
-
 = Service Description =
 
 When receiving an INVITE request, the application will call out to the Mobicents SIP Presence Service to check if the from address is a blocked contact. If that's the case it sends out a FORBIDDEN in response and the processing stops.
 
-http://www.mobicents.org/mss-presence-client-example-fail.png
+[[http://www.mobicents.org/mss-presence-client-example-fail.png]]
 
 If that's not the case it proxies the INVITE to the nex application in chain.
 
-http://www.mobicents.org/mss-presence-client-example-success.png
+[[http://www.mobicents.org/mss-presence-client-example-success.png]]
 
 All configuration is taken from the sip.xml and used in the application to contact the XDMS for doing the user provisionning on application startup (create user and initial resource list creation) and then retrieving is the user taken from the From Header of the SIP INVITE is present in the blocked contacts of the user.
 
@@ -23,7 +21,7 @@ This example is used in conjunction with the location service example as well to
 Download the latest version of the war file corresponding to this example from [https://oss.sonatype.org/content/groups/public/org/mobicents/servlet/sip/examples/call-blocking-presence/ here]
 
 Drop the downloaded war file into your tomcat_home/webapps directory or jboss_home/server/default/deploy directory
-Get the [http://sipservlets.googlecode.com/git/sip-servlets-examples/presence-client-example/presence-client-example-dar.properties.properties corresponding dar configuration file].
+Get the [https://github.com/Mobicents/sip-servlets/sip-servlets-examples/presence-client-example/presence-client-example-dar.properties.properties corresponding dar configuration file].
 
 To understand what the dar configuration file is used for, check the Application Router Documentation .
 
@@ -36,7 +34,7 @@ You can now run your container (Tomcat or Jboss).
  
 == From the source ==
 
-Please check out the speed dial example located under [http://code.google.com/p/sipservlets/source/browse/#git%2Fsip-servlets-examples%2Fpresence-client-example this location]
+Please check out the speed dial example located under [https://github.com/Mobicents/sip-servlets/sip-servlets-examples/presence-client-example this location]
 from the svn repository. Just call mvn clean install war:inplace to create the war file in the target directory
 
 = How to play with it =
