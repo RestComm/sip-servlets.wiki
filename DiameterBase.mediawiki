@@ -65,6 +65,6 @@ You should see there is one first request, right after the invite and before the
 
 You can see the user balance in the emulator: in the menu Config > Account > Click on "00001000-Klas Svensson" and watch the balance. Stretch the window down to see the history.
 
-http://www.mobicents.org/config_account.png
+[[http://www.mobicents.org/config_account.png]]
 
 Please note that this is not the most correct way to do charging, as Diameter provides other means such as unit reservation, but only as purpose of a demo, where you can see debit and refund working. Also, this is a fixed price call, no matter what the duration. You can also have it using time-based charging.
