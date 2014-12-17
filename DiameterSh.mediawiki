@@ -1,5 +1,3 @@
-#summary Diameter Sh OpenIMS Core Integration Service
-
 = Service Description =
 
 In this example we will show some integration between Mobicents and OpenIMS, using the Diameter Sh interface to receive profile updates and SIP.
@@ -18,7 +16,7 @@ This flow is described in the [http://mobicents-public.googlegroups.com/web/Mobi
 Download the latest version of the war file corresponding to this example from [https://oss.sonatype.org/content/groups/public/org/mobicents/servlet/sip/examples/diameter-openims/ here]
 
 Drop the downloaded war file into your tomcat_home/webapps directory or jboss_home/server/default/deploy directory
-Get the [http://sipservlets.googlecode.com/git/sip-servlets-examples/diameter-openims/diameteropenims-dar.properties corresponding dar configuration file].
+Get the [https://github.com/Mobicents/sip-servlets/sip-servlets-examples/diameter-openims/diameteropenims-dar.properties corresponding dar configuration file].
 
 To understand what the dar configuration file is used for, check the Application Router Documentation .
 
@@ -31,7 +29,7 @@ You can now run your container (Tomcat or Jboss).
  
 == From the source ==
 
-Please check out the speed dial example located under [http://code.google.com/p/sipservlets/source/browse/#git%2Fsip-servlets-examples%2Fdiameter-openims this location]
+Please check out the speed dial example located under [https://github.com/Mobicents/sip-servlets/sip-servlets-examples/diameter-openims this location]
 from the svn repository. Just call mvn clean install war:inplace to create the war file in the target directory
 
 = Configuration =
@@ -46,7 +44,7 @@ It is a not-so-easy task, we advise to not tweak too much at the beginning and j
 
 You can either install it from the source and follow the [http://www.openimscore.org/installation_guide OpenIMS Core Installation guide] or use a VM ready to run [http://www.openimscore.org/vm VMWare image].
 
-To help you out a bit, we provide a bunch of example configuration files on setting up the whole thing on IP Address 192.168.0.10 in [http://sipservlets.googlecode.com/git/sip-servlets-examples/diameter-openims/conf/ the conf directory of the example] (from the source)
+To help you out a bit, we provide a bunch of example configuration files on setting up the whole thing on IP Address 192.168.0.10 in [https://github.com/Mobicents/sip-servlets/sip-servlets-examples/diameter-openims/conf/ the conf directory of the example] (from the source)
 
 This conf directory is break down in the following sub directories (Please notice that each file in those directories as a comment saying where the file should be located in your file system ) :
 
@@ -119,7 +117,7 @@ Then register and cross your fingers so that it goes through all the way. Regist
 Install Mobicents Diameter or make sure it is already installed (it comes prepackaged with the Mobicents Sip Servlets JBoss Version)
 You have one file to modify so that it can connect to OpenIMS Core. In JBOSS_HOME/server/default/deploy/mobicents-diameter-mux-1.0.0.BETA3.sar/lib , you need to modify the org/mobicents/diameter/stack/jdiameter-config.xml file in the mobicents-diameter-mux-jar-1.0.0.BETA3.jar archive
 
-Modify it with the file located at http://sipservlets.googlecode.com/git/sip-servlets-examples/diameter-openims/conf/mobicents-jdiameter/jdiameter-config.xml (Make sure you modify all the 192.168.0.10 IP addresses in that file to map to your own IP address)
+Modify it with the file located at [https://github.com/Mobicents/sip-servlets/sip-servlets-examples/diameter-openims/conf/mobicents-jdiameter/jdiameter-config.xml] (Make sure you modify all the 192.168.0.10 IP addresses in that file to map to your own IP address)
 
 == Mobicents Sip Servlets ==
 
@@ -147,7 +145,7 @@ It is usually only needed to modify origin.ip to match to your own IP address. a
 
 Then do a mvn clean install>> and deploy the war to <<<JBOSS_HOME/server/default/deploy .
 
-Get the corresponding [http://sipservlets.googlecode.com/git/sip-servlets-examples/diameter-openims/diameteropenims-dar.properties dar configuration file].
+Get the corresponding [https://github.com/Mobicents/sip-servlets/sip-servlets-examples/diameter-openims/diameteropenims-dar.properties dar configuration file].
 
 Drop it in your jboss_home/server/default/conf/dars directory.
 
