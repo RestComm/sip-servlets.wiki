@@ -1,16 +1,14 @@
-#summary Usage of Sip Servlets Application Maven Archetype to build my first SIP Servlets application
-
 = Creating the Hello SIP World Project =
 
 To create your SIP Servlets application
 
-{{{
-mvn archetype:generate -DgroupId=com.mycompany.app -DartifactId=my-sipapp -DarchetypeGroupId=org.mobicents.servlet.sip.archetypes -DarchetypeArtifactId=maven-archetype-sipapp -DarchetypeVersion=1.1
-}}}
+
+<pre>mvn archetype:generate -DgroupId=com.mycompany.app -DartifactId=my-sipapp -DarchetypeGroupId=org.mobicents.servlet.sip.archetypes -DarchetypeArtifactId=maven-archetype-sipapp -DarchetypeVersion=1.1</pre>
+
 
 this should give a similar output to the one below
 
-{{{
+<pre>
 [INFO] Scanning for projects...
 [INFO]                                                                         
 [INFO] ------------------------------------------------------------------------
@@ -58,11 +56,11 @@ package: com.mycompany.app
 [INFO] Finished at: Tue May 01 17:09:58 CEST 2012
 [INFO] Final Memory: 8M/91M
 [INFO] ------------------------------------------------------------------------
-}}}
+</pre>
 
 Once the Maven Archetype plugin creates the project, change directories into the my-sipapp directory and take a look at the pom.xml. You should see the *Initial POM for the my-sipapp Project*. 
 
-{{{
+<pre>
 <?xml version="1.0" encoding="UTF-8"?>
 <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
   <modelVersion>4.0.0</modelVersion>
@@ -158,7 +156,7 @@ Once the Maven Archetype plugin creates the project, change directories into the
 		</repository>	 
 	</repositories>
 </project>
-}}}
+</pre>
 
 Notice the packaging element contains the value war. This packaging type is what configures Maven to produce a web application archive in a WAR file. A project with war packaging is going to create a WAR file in the target/ directory. The default name of this file is ${artifactId}-${version}.war. In this project, the default WAR would be generated in target/my-sipapp-1.0-SNAPSHOT.war. In the my-sipapp project, we’ve customized the name of the generated WAR file by adding a finalName element inside of this project’s build configuration. With a finalName of my-sipapp, the package phase produces a WAR file in target/my-sipapp.war.
 
@@ -170,14 +168,14 @@ and deploy your application in either $TOMCAT_HOME/webapps or $JBOSS_HOME/server
 
 You can now start the container and make a call using your favorite SIP Client
 
-_Please note the call will probably be terminated right away since this example doesn't handle the Media Part and usually SIP Clients terminate the call if the media path can't be established_
+  Please note the call will probably be terminated right away since this example doesn't handle the Media Part and usually SIP Clients terminate the call if the media path can't be established
 
 
 = Troubleshooting =
 
 In case a new version of the maven sipapp archetype has been recently released and is not yet synched to the Maven Central Repository, the oss.sonatype.org maven repository has to be added to the maven global configuration to be able to fetch the archetype. This is achieved by adding the following profile to your M2_HOME/conf/settings.xml
 
-{{{
+<pre>
 <profile>
   <id>maven-archectype-sipapp</id>
   <repositories>
@@ -213,9 +211,9 @@ In case a new version of the maven sipapp archetype has been recently released a
     </pluginRepository>
   </pluginRepositories>
 </profile>
-}}}
+</pre>
 
 and the profile should be added mentioned above to create the application 
-{{{
+<pre>
 mvn archetype:generate -DgroupId=com.mycompany.app -DartifactId=my-sipapp -DarchetypeGroupId=org.mobicents.servlet.sip.archetypes -DarchetypeArtifactId=maven-archetype-sipapp -DarchetypeVersion=1.1 -P maven-archectype-sipapp
-}}}
+</pre>
