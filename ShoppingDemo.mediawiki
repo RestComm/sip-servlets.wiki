@@ -48,7 +48,7 @@ To use this dar file for this service, specify in the Service xml tag, darConfig
 conf/dars/shopping-demo-dar.properties
 
 You can now run your container (Tomcat or Jboss).
- 
+
 == From the source ==
 
 Please check out the speed dial example located under [https://github.com/Mobicents/sip-servlets/sip-servlets-examples/shopping-demo-jsr309 this location]
