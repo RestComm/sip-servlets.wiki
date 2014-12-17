@@ -1,5 +1,3 @@
-#summary a Diameter Ro/Rf service that performs online call charging.
-
 = Service Description =
 
 When an INVITE is received, the Diameter Ro/Rf service checks if the caller has enough balance to establish the call, by sending an Diameter Credit-Control-Request with Cc-Request-Type AVP set to 'INITIAL_REQUEST' to the Online Charging Server (OCS) to reserve initial units. If the user is not provisioned in the OCS or has insufficient funds, a 402 (Payment Required) message is sent back to the caller and the call is cancelled; if the user has enough funds to proceed, an initial amount of credit is reserved and the call establishment proceeds.
@@ -9,9 +7,9 @@ Once the call is terminated, the amount of unused units are returned to the OCS 
 
 The following scenarios for 3GPP TS 32.260 (Rel 9.10) are implemented in this example, with the S-CSCF being discarded for simplicity and the AS playing both roles:
 
-http://www.mobicents.org/diameter-ro-example-initiate.jpg
+[[http://www.mobicents.org/diameter-ro-example-initiate.jpg]]
 
-http://www.mobicents.org/diameter-ro-example-terminate.jpg
+[[http://www.mobicents.org/diameter-ro-example-terminate.jpg]]
 
 = How to activate it =
 
@@ -20,7 +18,7 @@ http://www.mobicents.org/diameter-ro-example-terminate.jpg
 Download the latest version of the war file corresponding to this example from [https://oss.sonatype.org/content/groups/public/org/mobicents/servlet/sip/examples/diameter-ro-rf/ here]
 
 Drop the downloaded war file into your tomcat_home/webapps directory or jboss_home/server/default/deploy directory
-Get the [http://sipservlets.googlecode.com/git/sip-servlets-examples/diameter-ro-rf/diameter-ro-rf-servlet-dar.properties corresponding dar configuration file].
+Get the [https://github.com/Mobicents/sip-servlets/blob/master/sip-servlets-examples/diameter-ro-rf/diameter-ro-rf-servlet-dar.properties corresponding dar configuration file].
 
 To understand what the dar configuration file is used for, check the Application Router Documentation .
 
@@ -33,7 +31,7 @@ You can now run your container (Tomcat or Jboss).
  
 == From the source ==
 
-Please check out the speed dial example located under [http://code.google.com/p/sipservlets/source/browse/#git%2Fsip-servlets-examples%2Fdiameter-ro-rf this location]
+Please check out the speed dial example located under [https://github.com/Mobicents/sip-servlets/blob/master/sip-servlets-examples/diameter-ro-rf this location]
 from the svn repository. Just call mvn clean install war:inplace to create the war file in the target directory
 
 = Configuration =
@@ -42,7 +40,7 @@ from the svn repository. Just call mvn clean install war:inplace to create the w
 
 Configure your Diameter client in  $JBOSS_HOME/server/default/deploy/mobicents-diameter-mux-sar-jboss-5-`*`.FINAL.sar/config/jdiameter-config.xml under MSS with the following:
 
-{{{
+<nowiki> 
 <?xml version="1.0"?>
 <Configuration xmlns="http://www.jdiameter.org/jdiameter-server">
 
@@ -102,7 +100,7 @@ Configure your Diameter client in  $JBOSS_HOME/server/default/deploy/mobicents-d
   <Extensions />
 
 </Configuration>
-}}}
+</nowiki> 
 
 == Mobicents Diameter Charging Server Simulator ==
 
