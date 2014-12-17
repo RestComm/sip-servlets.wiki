@@ -162,7 +162,7 @@ Notice the packaging element contains the value war. This packaging type is what
 
 = Deploying to Mobicents =
 
-[https://mobicents.ci.cloudbees.com/job/Mobicents-SipServlets-Release/lastSuccessfulBuild/artifact/documentation/html_single/index.html#sssicar-SIP_Servlets_Server-Installing_Configuring_and_Running Install Mobicents as described in the User Guide]
+[http://docs.telestax.com/sip-servlets-getting-started-mss-jboss-as7/ Mobicents as described in the User Guide]
 
 and deploy your application in either $TOMCAT_HOME/webapps or $JBOSS_HOME/server/default/deploy and copy over the my-sipapp/dar/mobicents-dar.properties to the $TOMCAT_HOME/conf/dars or $JBOSS_HOME/server/default/conf/dars/mobicents-dar.properties
 
