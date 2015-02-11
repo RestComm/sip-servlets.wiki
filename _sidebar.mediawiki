@@ -4,21 +4,21 @@
 
 [[Downloads]]
 
-[[https://github.com/Mobicents/sip-servlets/issues | Roadmap]]
+[https://github.com/Mobicents/sip-servlets/issues Roadmap]
 
 =Documentation=
 
-[[http://docs.telestax.com/sip-servlets-homepage/ | Community User Guide]]
+[http://docs.telestax.com/sip-servlets-homepage/ Community User Guide]
 
-[[https://mobicents.ci.cloudbees.com/job/MobicentsSipServlets-Release/lastSuccessfulBuild/artifact/documentation/jsr289-apidocs/javadocs/index.html | SIP Servlets 1.1 Javadoc]]
+[https://mobicents.ci.cloudbees.com/job/MobicentsSipServlets-Release/lastSuccessfulBuild/artifact/documentation/jsr289-apidocs/javadocs/index.html  SIP Servlets 1.1 Javadoc]
 
-[[https://mobicents.ci.cloudbees.com/job/MobicentsSipServlets-Release/lastSuccessfulBuild/artifact/documentation/jsr289-extensions-apidocs/index.html | Mobicents SIP Servlets Extensions Javadoc]]
+[https://mobicents.ci.cloudbees.com/job/MobicentsSipServlets-Release/lastSuccessfulBuild/artifact/documentation/jsr289-extensions-apidocs/index.html Mobicents SIP Servlets Extensions Javadoc]
 
 =Frameworks=
 
-[[http://docs.jboss.org/mobicents/frameworks/ctf/1.0.0.ALPHA1/user_guide/en-US/html_single/ | CDI Telco Framework]]
+[http://docs.jboss.org/mobicents/frameworks/ctf/1.0.0.ALPHA1/user_guide/en-US/html_single/ CDI Telco Framework]
 
-[[http://www.mobicents.org/mss-ssf.html | SSF]]
+[http://www.mobicents.org/mss-ssf.html SSF]
 
 =Examples=
 
