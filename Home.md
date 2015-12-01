@@ -4,7 +4,7 @@ Mobicents SIP Servlets delivers a consistent, open platform on which to develop 
 
 Following is the list of features making it one of the best open source Sip Servlets 1.1 implementation out there :
 
-* [More than 15 examples](http://docs.telestax.com/sip-servlets-example-applications) covering all imporant features to boostrap you real fast
+* [More than 15 examples](http://docs.telestax.com/sip-servlets-example-applications) covering all imporant features to bootstrap you real fast
 * [Clustering and High Availability](http://docs.telestax.com/sip-servlets-clustering-high-availability/) for scaling out
 * [An Enterprise Monitoring and Management Console](http://docs.telestax.com/sip-servlets-enterprise-monitoring-management/) to effectively manage and monitor the server and your applications
 * [Built-in Media Support](http://docs.telestax.com/sip-servlest-advanced-features-sip-servlets-server/) to build PBX, Announcement, Conference, IVR, Call Centers, [WebRTC Gateway](http://www.dialogic.com/en/company/press-releases/2014/2014-11-12-telestax-and-dialogic-validate-their-webrtc-platform-for-cloud-ready-web-services.aspx) applications
