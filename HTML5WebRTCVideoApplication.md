@@ -3,9 +3,9 @@
 Introduction
 ========
 
-Mobicents SIP Servlets is bringing realtime communications (voice & video) to your Browser using HTML5 [WebRTC](http://webrtc.org) and [SIP Over WebSockets](https://tools.ietf.org/html/rfc7118) ! See *[the Video of the Demo](http://vimeo.com/51744602) !*
+RestComm SIP Servlets is bringing realtime communications (voice & video) to your Browser using HTML5 [WebRTC](http://webrtc.org) and [SIP Over WebSockets](https://tools.ietf.org/html/rfc7118) ! See *[the Video of the Demo](http://vimeo.com/51744602) !*
 
-The Mobicents HTML5 WebRTC Client allows you to make video calls from/to any Web Browser supporting [WebRTC](http://webrtc.org), ( (only Google Chrome Firefox and Opera supports it so far but some plugins exists to enable it on IE and Safari) as well as SIP Endpoints.
+The RestComm HTML5 WebRTC Client allows you to make video calls from/to any Web Browser supporting [WebRTC](http://webrtc.org), ( (only Google Chrome Firefox and Opera supports it so far but some plugins exists to enable it on IE and Safari) as well as SIP Endpoints.
 
 Technology
 ========
