@@ -12,7 +12,7 @@
 
 [https://mobicents.ci.cloudbees.com/job/MobicentsSipServlets-Release/lastSuccessfulBuild/artifact/documentation/jsr289-apidocs/javadocs/index.html  SIP Servlets 1.1 Javadoc]
 
-[https://mobicents.ci.cloudbees.com/job/MobicentsSipServlets-Release/lastSuccessfulBuild/artifact/documentation/jsr289-extensions-apidocs/index.html Mobicents SIP Servlets Extensions Javadoc]
+[https://mobicents.ci.cloudbees.com/job/MobicentsSipServlets-Release/lastSuccessfulBuild/artifact/documentation/jsr289-extensions-apidocs/index.html RestComm SIP Servlets Extensions Javadoc]
 
 =Frameworks=
 
@@ -34,4 +34,4 @@
 
 [[MSSTestsuite | Write a Test/Run the Testsuite]]
 
-[[MSSEclipse | Mobicents Sip Servlets in Eclipse]]
+[[MSSEclipse | RestComm Sip Servlets in Eclipse]]
