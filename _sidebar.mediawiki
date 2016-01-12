@@ -2,9 +2,9 @@
 
 [[Home]]
 
-[https://github.com/Mobicents/sip-servlets/releases Downloads]
+[https://github.com/RestComm/sip-servlets/releases Downloads]
 
-[https://github.com/Mobicents/sip-servlets/issues Roadmap]
+[https://github.com/RestComm/sip-servlets/issues Roadmap]
 
 =Documentation=
 
@@ -30,7 +30,7 @@
 
 =Contribute=
 
-[[Contribute-to-Mobicents-SIP-Servlets | How to Contribute]]
+[[Contribute-to-RestComm-SIP-Servlets | How to Contribute]]
 
 [[MSSTestsuite | Write a Test/Run the Testsuite]]
 
