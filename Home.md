@@ -1,4 +1,4 @@
-Mobicents SIP Servlets delivers a consistent, open platform on which to develop and deploy portable and distributable SIP and Converged JEE services.  It is the first open source certified implementation of the SIP Servlet v1.1 (JSR 289 Spec) on top of Tomcat & JBoss containers and strive to feature best performances, security, foster innovation with our [HTML5 WebRTC Client](https://github.com/Mobicents/sip-servlets/wiki/HTML5WebRTCVideoApplication) working on top of Mobicents SIP Servlets
+RestComm SIP Servlets delivers a consistent, open platform on which to develop and deploy portable and distributable SIP and Converged JEE services.  It is the first open source certified implementation of the SIP Servlet v1.1 (JSR 289 Spec) on top of Tomcat & JBoss containers and strive to feature best performances, security, foster innovation with our [HTML5 WebRTC Client](https://github.com/RestComm/sip-servlets/wiki/HTML5WebRTCVideoApplication) working on top of RestComm SIP Servlets
 
 ![](https://raw.githubusercontent.com/wiki/RestComm/sip-servlets/images/RestComm-SIP-Servlets-Stack.png)
 
