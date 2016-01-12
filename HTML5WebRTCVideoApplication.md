@@ -12,12 +12,12 @@ Technology
 Client Side
 ========
 
-The [Client Side of the application](https://github.com/Mobicents/sip-servlets/tree/master/sip-servlets-examples/websocket-b2bua/src/main/sipapp/Room) was built using Twitter Boostrap for the UI, jQuery for the javascript interactions and [WebRTComm](http://code.google.com/p/webrtcomm/) for establishing the Call Sessions through [SIP Over WebSockets](http://tools.ietf.org/html/rfc7118). 
+The [Client Side of the application](https://github.com/RestComm/sip-servlets/tree/master/sip-servlets-examples/websocket-b2bua/src/main/sipapp/Room) was built using Twitter Boostrap for the UI, jQuery for the javascript interactions and [WebRTComm](http://code.google.com/p/webrtcomm/) for establishing the Call Sessions through [SIP Over WebSockets](http://tools.ietf.org/html/rfc7118). 
 
 The Server Side
 ========
 
-WebRTComm communicates with Mobicents SIP Servlets JAIN SIP Stack which supports [SIP Over WebSockets](http://tools.ietf.org/html/rfc7118). The [Server Side Application](https://github.com/Mobicents/sip-servlets/blob/master/sip-servlets-examples/websocket-b2bua/src/main/java/org/mobicents/servlet/sip/example/WebSocketB2BUASipServlet.java) is a standard simple Back To Back User Agent that handles the SIP Over WebSockets Transport transparently and can bridge to any SIP EndPoint
+WebRTComm communicates with RestComm SIP Servlets JAIN SIP Stack which supports [SIP Over WebSockets](http://tools.ietf.org/html/rfc7118). The [Server Side Application](https://github.com/RestComm/sip-servlets/blob/master/sip-servlets-examples/websocket-b2bua/src/main/java/org/mobicents/servlet/sip/example/WebSocketB2BUASipServlet.java) is a standard simple Back To Back User Agent that handles the SIP Over WebSockets Transport transparently and can bridge to any SIP EndPoint
 
 Requirements
 ========
@@ -25,14 +25,14 @@ Requirements
 Google Chrome 36+ and Firefox 22+
 ========
 
-WebRTC is enabled by default in Google Chrome, FireFox and Opera, so no specific setup is required, however since the release of Mobicents SIP Servlets 2.1.547, so make sure to use our latest releases from [https://github.com/Mobicents/sip-servlets/releases](https://github.com/Mobicents/sip-servlets/releases)
+WebRTC is enabled by default in Google Chrome, FireFox and Opera, so no specific setup is required, however since the release of RestComm SIP Servlets 2.1.547, so make sure to use our latest releases from [https://github.com/RestComm/sip-servlets/releases](https://github.com/RestComm/sip-servlets/releases)
 
 Running the Example
 ========
 
-Install the latest version of Mobicents SIP Servlets and start it, [see our User Guide](http://docs.telestax.com/sip-servlets-getting-started-mss-jboss-as7/).
+Install the latest version of RestComm SIP Servlets and start it, [see our User Guide](http://docs.telestax.com/sip-servlets-getting-started-mss-jboss-as7/).
 
-Be aware that you need to start Mobicents SIP Servlets on a network interface so that it is accessible from the network :
+Be aware that you need to start RestComm SIP Servlets on a network interface so that it is accessible from the network :
   * For JBoss AS 7, use `$JBOSS_HOME/bin./standalone.sh -c standalone-sip.xml -b <ip_address>`
   * For Tomcat 7, modify the `$CATALINA_HOME/conf/server.xml` and change the connectors' IP Address attribute to your network IP Address
 
