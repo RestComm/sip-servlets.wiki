@@ -16,11 +16,11 @@ Here is our list of examples that also helps us testing out our implementation, 
   * [Click to Call](https://github.com/RestComm/sip-servlets/wiki/Click2Call) : Converged application
   * [Chat Server](https://github.com/RestComm/sip-servlets/wiki/ChatServer) : support for sip extension MESSAGE
 
-= Advanced Examples =
+##Advanced Examples
 
   * [Examples for RestComm Sip Servlets on JBoss AS 7.x](https://github.com/RestComm/sip-servlets/wiki/MSSJBoss5Examples) only showcasing Media (JSR 309 based) and Diameter/IMS are also available
 
-= Java EE6/Servlet 3.0 Examples =
+##Java EE6/Servlet 3.0 Examples
 
 Because they leverages unique features of Servlet 3.0 and Java EE 6 specifications, the examples below will work only on RestComm Sip Servlets on Tomcat 7 or JBoss AS 7
 
