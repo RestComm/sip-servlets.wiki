@@ -7,11 +7,11 @@ For testing against the examples you'll need to use some SIP softphones. We test
 
 Here is our list of examples that also helps us testing out our implementation, those examples will work on all versions of RestComm Sip Servlets (Tomcat 7 and JBoss AS 7.x) :
 
-  * [Call Blocking](https://mobicents.ci.cloudbees.com/job/MobicentsSipServlets-Release/lastSuccessfulBuild/artifact/documentation/html_single/index.html#sfss-The_Call-Blocking_Service) : UAS application
-  * [CallForwarding](https://mobicents.ci.cloudbees.com/job/MobicentsSipServlets-Release/lastSuccessfulBuild/artifact/documentation/html_single/index.html#sfss-The_Call-Forwarding_Service) : B2BUA application
-  * The two previous examples can be composed and become a new application known as [Call Controller](https://mobicents.ci.cloudbees.com/job/MobicentsSipServlets-Release/lastSuccessfulBuild/artifact/documentation/html_single/index.html#sfss-The_Call-Controller_Service)
+  * [Call Blocking](https://mobicents.ci.cloudbees.com/job/RestcommSipServlets-Release/lastSuccessfulBuild/artifact/documentation/html_single/index.html#sfss-The_Call-Blocking_Service) : UAS application
+  * [CallForwarding](https://mobicents.ci.cloudbees.com/job/RestcommSipServlets-Release/lastSuccessfulBuild/artifact/documentation/html_single/index.html#sfss-The_Call-Forwarding_Service) : B2BUA application
+  * The two previous examples can be composed and become a new application known as [Call Controller](https://mobicents.ci.cloudbees.com/job/RestcommSipServlets-Release/lastSuccessfulBuild/artifact/documentation/html_single/index.html#sfss-The_Call-Controller_Service)
   * [Speed Dial](https://github.com/RestComm/sip-servlets/wiki/SpeedDial) : proxy application
-  * [Location Service](https://mobicents.ci.cloudbees.com/job/MobicentsSipServlets-Release/lastSuccessfulBuild/artifact/documentation/html_single/index.html#sfss-The_Location_Service) : proxy application
+  * [Location Service](https://mobicents.ci.cloudbees.com/job/RestcommSipServlets-Release/lastSuccessfulBuild/artifact/documentation/html_single/index.html#sfss-The_Location_Service) : proxy application
   * The two previous examples can be composed and become a new application showing what can be achieved with two [chained proxy applications](https://github.com/RestComm/sip-servlets/wiki/SpeedDialLocationService)
   * [Click to Call](https://github.com/RestComm/sip-servlets/wiki/Click2Call) : Converged application
   * [Chat Server](https://github.com/RestComm/sip-servlets/wiki/ChatServer) : support for sip extension MESSAGE
