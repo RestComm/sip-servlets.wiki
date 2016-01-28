@@ -14,5 +14,5 @@ Following is the list of features making it one of the best open source Sip Serv
   * [Spring SipServlets Framework](http://www.mobicents.org/products_sip_servlets.html#mss-ssf.html)
   * [ECharts For SIP Servlets framework (E4SS)](http://echarts.org/ECharts-for-SIP-Servlets/What-is-ECharts-for-SIP-Servlets.html)
 * [Concurrency and Congestion Control](http://docs.telestax.com/sip-servlets-concurrency-congestion-control/)
-* [Diameter Support](https://code.google.com/p/jdiameter/) and [IMS](http://docs.telestax.com/sip-ims-extensions/) Support
+* [Diameter Support](https://github.com/RestComm/jdiameter) and [IMS](http://docs.telestax.com/sip-ims-extensions/) Support
 * [SIP Servlets/JAIN SLEE Interoperability](http://docs.telestax.com/sip-servlets-jain-slee-interoperability/)
