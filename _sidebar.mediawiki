@@ -10,9 +10,9 @@
 
 [http://docs.telestax.com/sip-servlets-homepage/ Community User Guide]
 
-[https://mobicents.ci.cloudbees.com/job/MobicentsSipServlets-Release/lastSuccessfulBuild/artifact/documentation/jsr289-apidocs/javadocs/index.html  SIP Servlets 1.1 Javadoc]
+[https://mobicents.ci.cloudbees.com/job/RestcommSipServlets-Release/lastSuccessfulBuild/artifact/documentation/jsr289-apidocs/javadocs/index.html  SIP Servlets 1.1 Javadoc]
 
-[https://mobicents.ci.cloudbees.com/job/MobicentsSipServlets-Release/lastSuccessfulBuild/artifact/documentation/jsr289-extensions-apidocs/index.html RestComm SIP Servlets Extensions Javadoc]
+[https://mobicents.ci.cloudbees.com/job/RestcommSipServlets-Release/lastSuccessfulBuild/artifact/documentation/jsr289-extensions-apidocs/index.html RestComm SIP Servlets Extensions Javadoc]
 
 =Frameworks=
 
